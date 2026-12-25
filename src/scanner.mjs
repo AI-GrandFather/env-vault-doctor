@@ -562,7 +562,7 @@ export function scanGitHistory(repoDir = process.cwd(), options = {}) {
 /**
  * Convert scan findings into a valid SARIF 2.1.0 report for GitHub Code Scanning.
  */
-export function toSarif(scanResult, toolVersion = "1.0.0") {
+export function toSarif(scanResult, toolVersion = "1.1.0") {
   const usedRuleIds = new Set(scanResult.findings.map((f) => f.ruleId));
   const rules = SECRET_RULES.filter((r) => usedRuleIds.has(r.id)).map((r) => ({
     id: r.id,

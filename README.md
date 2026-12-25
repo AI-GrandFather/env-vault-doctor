@@ -11,6 +11,16 @@ Built on Node.js 20+ standard library (`node:crypto`, `node:fs`, `node:child_pro
 
 ---
 
+![Terminal demo of env-vault-doctor](docs/demo.svg)
+
+Run it without cloning or installing (Node.js 20 or newer):
+
+```bash
+npx github:AI-GrandFather/env-vault-doctor check .env.example --schema .env.schema
+```
+
+[What changed in the latest version](CHANGELOG.md)
+
 ## Why This Exists
 
 Teams usually cobble together four separate tools (or pay per-seat SaaS fees for Doppler/Infisical) just to keep `.env` files sane:

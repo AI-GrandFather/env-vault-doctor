@@ -1,6 +1,6 @@
 {
-  "name": "env-vault-doctor",
-  "version": "1.0.0",
+  "name": "@atharmushtaq9/env-vault-doctor",
+  "version": "1.1.0",
   "description": "Zero-dependency .env secret leak scanner, declarative .env.schema validator, multi-environment drift detector, and local AES-256-GCM encrypted Git secrets vault.",
   "type": "module",
   "main": "./src/index.mjs",
@@ -51,6 +51,10 @@
     "examples/",
     "README.md",
     "LICENSE",
+    "CHANGELOG.md",
     "SECURITY.md"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
 }

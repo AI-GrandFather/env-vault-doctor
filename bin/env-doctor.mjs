@@ -25,7 +25,7 @@ import {
   toSarif,
 } from "../src/scanner.mjs";
 
-const VERSION = "1.0.0";
+const VERSION = "1.1.0";
 
 const HELP_TEXT = `env-vault-doctor v${VERSION}
 Zero-dependency .env secret leak scanner, schema validator, drift detector & AES-256-GCM Git vault.
