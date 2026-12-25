@@ -13,8 +13,8 @@
     "./scanner": "./src/scanner.mjs"
   },
   "bin": {
-    "env-doctor": "./bin/env-doctor.mjs",
-    "env-vault-doctor": "./bin/env-doctor.mjs"
+    "env-doctor": "bin/env-doctor.mjs",
+    "env-vault-doctor": "bin/env-doctor.mjs"
   },
   "scripts": {
     "test": "node test/run.mjs",
@@ -39,7 +39,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AI-GrandFather/env-vault-doctor.git"
+    "url": "git+https://github.com/AI-GrandFather/env-vault-doctor.git"
   },
   "homepage": "https://github.com/AI-GrandFather/env-vault-doctor#readme",
   "bugs": {

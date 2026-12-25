@@ -172,7 +172,7 @@ import {
   decryptEnvFromVault,
   scanDirectory,
   toSarif,
-} from "env-vault-doctor";
+} from "@atharmushtaq9/env-vault-doctor";
 ```
 
 ---
