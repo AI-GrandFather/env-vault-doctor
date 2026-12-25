@@ -1,5 +1,10 @@
 # env-vault-doctor
 
+[![CI](https://github.com/AI-GrandFather/env-vault-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/env-vault-doctor/actions/workflows/ci.yml)
+[![Node](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen)](https://nodejs.org/)
+[![Dependencies](https://img.shields.io/badge/dependencies-0-blue)](./package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](./LICENSE)
+
 Zero-dependency `.env` secret leak scanner, declarative `.env.schema` type validator, multi-environment drift detector, and local **AES-256-GCM** encrypted Git secrets vault.
 
 Built on Node.js 20+ standard library (`node:crypto`, `node:fs`, `node:child_process`) with **0 npm dependencies** and **0 paid SaaS accounts**.
