@@ -1,0 +1,48 @@
+{
+  "name": "env-vault-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency .env secret leak scanner, declarative .env.schema validator, multi-environment drift detector, and local AES-256-GCM encrypted Git secrets vault.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./parser": "./src/parser.mjs",
+    "./schema": "./src/schema.mjs",
+    "./drift": "./src/drift.mjs",
+    "./vault": "./src/vault.mjs",
+    "./scanner": "./src/scanner.mjs"
+  },
+  "bin": {
+    "env-doctor": "./bin/env-doctor.mjs",
+    "env-vault-doctor": "./bin/env-doctor.mjs"
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "example:check": "node bin/env-doctor.mjs check examples/.env.example --schema examples/.env.schema"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "dotenv",
+    "secrets",
+    "secret-scanner",
+    "env-validation",
+    "aes-256-gcm",
+    "vault",
+    "sarif",
+    "devsecops",
+    "zero-dependency",
+    "nodejs"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AI-GrandFather/env-vault-doctor.git"
+  },
+  "homepage": "https://github.com/AI-GrandFather/env-vault-doctor#readme",
+  "bugs": {
+    "url": "https://github.com/AI-GrandFather/env-vault-doctor/issues"
+  }
+}

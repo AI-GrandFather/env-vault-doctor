@@ -1,0 +1,10 @@
+dotenv
+secret-scanner
+secrets-management
+aes-256-gcm
+env-validation
+devsecops
+sarif
+security-tools
+zero-dependency
+nodejs

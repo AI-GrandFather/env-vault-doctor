@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Run full test suite
+        run: npm test
+
+      - name: CLI smoke check (self-scan + schema example)
+        run: |
+          node bin/env-doctor.mjs --version
+          node bin/env-doctor.mjs example examples/.env.schema > /tmp/generated.env.example
+          node bin/env-doctor.mjs scan . --fail-on-leak
