@@ -44,5 +44,13 @@
   "homepage": "https://github.com/AI-GrandFather/env-vault-doctor#readme",
   "bugs": {
     "url": "https://github.com/AI-GrandFather/env-vault-doctor/issues"
-  }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ]
 }
